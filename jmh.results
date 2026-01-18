@@ -1,0 +1,725 @@
+# JMH version: 1.37
+# VM version: JDK 25.0.1, OpenJDK 64-Bit Server VM, 25.0.1+8-27
+# VM invoker: C:\Users\LAZER\.jdks\openjdk-25.0.1\bin\java.exe
+# VM options: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 300 ms each
+# Measurement: 7 iterations, 300 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v1
+# Parameters: (dataset = RANDOM, size = 512)
+
+# Run progress: 0,00% complete, ETA 00:01:26
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 88,963 us/op
+# Warmup Iteration   2: 86,675 us/op
+# Warmup Iteration   3: 85,407 us/op
+# Warmup Iteration   4: 80,536 us/op
+# Warmup Iteration   5: 84,077 us/op
+Iteration   1: 84,850 us/op
+Iteration   2: 83,684 us/op
+Iteration   3: 83,824 us/op
+Iteration   4: 77,871 us/op
+Iteration   5: 82,693 us/op
+Iteration   6: 84,790 us/op
+Iteration   7: 85,386 us/op
+
+# Run progress: 4,17% complete, ETA 00:01:27
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 101,774 us/op
+# Warmup Iteration   2: 90,117 us/op
+# Warmup Iteration   3: 85,508 us/op
+# Warmup Iteration   4: 84,553 us/op
+# Warmup Iteration   5: 83,217 us/op
+Iteration   1: 83,945 us/op
+Iteration   2: 83,937 us/op
+Iteration   3: 84,854 us/op
+Iteration   4: 84,459 us/op
+Iteration   5: 84,881 us/op
+Iteration   6: 80,838 us/op
+Iteration   7: 78,576 us/op
+
+
+Result "ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v1":
+  83,185 ±(99.9%) 2,701 us/op [Average]
+  (min, avg, max) = (77,871, 83,185, 85,386), stdev = 2,394
+  CI (99.9%): [80,484, 85,886] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.1, OpenJDK 64-Bit Server VM, 25.0.1+8-27
+# VM invoker: C:\Users\LAZER\.jdks\openjdk-25.0.1\bin\java.exe
+# VM options: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 300 ms each
+# Measurement: 7 iterations, 300 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v1
+# Parameters: (dataset = RANDOM, size = 2048)
+
+# Run progress: 8,33% complete, ETA 00:01:24
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 1668,114 us/op
+# Warmup Iteration   2: 1636,159 us/op
+# Warmup Iteration   3: 1628,051 us/op
+# Warmup Iteration   4: 1667,855 us/op
+# Warmup Iteration   5: 1654,171 us/op
+Iteration   1: 1655,992 us/op
+Iteration   2: 1630,673 us/op
+Iteration   3: 1653,943 us/op
+Iteration   4: 1659,838 us/op
+Iteration   5: 1636,237 us/op
+Iteration   6: 1658,030 us/op
+Iteration   7: 1656,308 us/op
+
+# Run progress: 12,50% complete, ETA 00:01:20
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 1719,559 us/op
+# Warmup Iteration   2: 1632,987 us/op
+# Warmup Iteration   3: 1663,024 us/op
+# Warmup Iteration   4: 1656,957 us/op
+# Warmup Iteration   5: 1658,454 us/op
+Iteration   1: 1653,514 us/op
+Iteration   2: 1654,168 us/op
+Iteration   3: 1629,768 us/op
+Iteration   4: 1655,182 us/op
+Iteration   5: 1641,047 us/op
+Iteration   6: 1628,856 us/op
+Iteration   7: 1652,019 us/op
+
+
+Result "ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v1":
+  1647,541 ±(99.9%) 13,006 us/op [Average]
+  (min, avg, max) = (1628,856, 1647,541, 1659,838), stdev = 11,529
+  CI (99.9%): [1634,535, 1660,547] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.1, OpenJDK 64-Bit Server VM, 25.0.1+8-27
+# VM invoker: C:\Users\LAZER\.jdks\openjdk-25.0.1\bin\java.exe
+# VM options: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 300 ms each
+# Measurement: 7 iterations, 300 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v1
+# Parameters: (dataset = RANDOM, size = 8192)
+
+# Run progress: 16,67% complete, ETA 00:01:16
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 40612,663 us/op
+# Warmup Iteration   2: 23279,038 us/op
+# Warmup Iteration   3: 22579,321 us/op
+# Warmup Iteration   4: 22614,271 us/op
+# Warmup Iteration   5: 22558,550 us/op
+Iteration   1: 22254,864 us/op
+Iteration   2: 22349,057 us/op
+Iteration   3: 22453,914 us/op
+Iteration   4: 22560,993 us/op
+Iteration   5: 22219,686 us/op
+Iteration   6: 22386,314 us/op
+Iteration   7: 22331,821 us/op
+
+# Run progress: 20,83% complete, ETA 00:01:12
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 36397,444 us/op
+# Warmup Iteration   2: 22870,571 us/op
+# Warmup Iteration   3: 22858,736 us/op
+# Warmup Iteration   4: 22571,536 us/op
+# Warmup Iteration   5: 22492,171 us/op
+Iteration   1: 22523,614 us/op
+Iteration   2: 22831,943 us/op
+Iteration   3: 22845,143 us/op
+Iteration   4: 22869,843 us/op
+Iteration   5: 22573,036 us/op
+Iteration   6: 22857,443 us/op
+Iteration   7: 22877,050 us/op
+
+
+Result "ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v1":
+  22566,766 ±(99.9%) 277,734 us/op [Average]
+  (min, avg, max) = (22219,686, 22566,766, 22877,050), stdev = 246,204
+  CI (99.9%): [22289,032, 22844,500] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.1, OpenJDK 64-Bit Server VM, 25.0.1+8-27
+# VM invoker: C:\Users\LAZER\.jdks\openjdk-25.0.1\bin\java.exe
+# VM options: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 300 ms each
+# Measurement: 7 iterations, 300 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v1
+# Parameters: (dataset = NEARLY_SORTED, size = 512)
+
+# Run progress: 25,00% complete, ETA 00:01:09
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 49,126 us/op
+# Warmup Iteration   2: 46,771 us/op
+# Warmup Iteration   3: 47,124 us/op
+# Warmup Iteration   4: 46,529 us/op
+# Warmup Iteration   5: 46,626 us/op
+Iteration   1: 50,017 us/op
+Iteration   2: 49,630 us/op
+Iteration   3: 54,473 us/op
+Iteration   4: 46,171 us/op
+Iteration   5: 47,334 us/op
+Iteration   6: 48,455 us/op
+Iteration   7: 58,566 us/op
+
+# Run progress: 29,17% complete, ETA 00:01:05
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 49,436 us/op
+# Warmup Iteration   2: 46,276 us/op
+# Warmup Iteration   3: 46,579 us/op
+# Warmup Iteration   4: 46,580 us/op
+# Warmup Iteration   5: 46,661 us/op
+Iteration   1: 46,858 us/op
+Iteration   2: 46,826 us/op
+Iteration   3: 46,850 us/op
+Iteration   4: 46,991 us/op
+Iteration   5: 46,937 us/op
+Iteration   6: 47,346 us/op
+Iteration   7: 48,712 us/op
+
+
+Result "ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v1":
+  48,940 ±(99.9%) 3,945 us/op [Average]
+  (min, avg, max) = (46,171, 48,940, 58,566), stdev = 3,497
+  CI (99.9%): [44,996, 52,885] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.1, OpenJDK 64-Bit Server VM, 25.0.1+8-27
+# VM invoker: C:\Users\LAZER\.jdks\openjdk-25.0.1\bin\java.exe
+# VM options: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 300 ms each
+# Measurement: 7 iterations, 300 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v1
+# Parameters: (dataset = NEARLY_SORTED, size = 2048)
+
+# Run progress: 33,33% complete, ETA 00:01:01
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 742,690 us/op
+# Warmup Iteration   2: 712,471 us/op
+# Warmup Iteration   3: 713,941 us/op
+# Warmup Iteration   4: 722,066 us/op
+# Warmup Iteration   5: 723,614 us/op
+Iteration   1: 712,654 us/op
+Iteration   2: 711,313 us/op
+Iteration   3: 711,829 us/op
+Iteration   4: 715,499 us/op
+Iteration   5: 725,375 us/op
+Iteration   6: 717,070 us/op
+Iteration   7: 719,286 us/op
+
+# Run progress: 37,50% complete, ETA 00:00:57
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 749,676 us/op
+# Warmup Iteration   2: 714,742 us/op
+# Warmup Iteration   3: 714,824 us/op
+# Warmup Iteration   4: 719,523 us/op
+# Warmup Iteration   5: 711,925 us/op
+Iteration   1: 715,638 us/op
+Iteration   2: 719,488 us/op
+Iteration   3: 716,075 us/op
+Iteration   4: 715,597 us/op
+Iteration   5: 725,489 us/op
+Iteration   6: 715,370 us/op
+Iteration   7: 716,424 us/op
+
+
+Result "ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v1":
+  716,936 ±(99.9%) 4,862 us/op [Average]
+  (min, avg, max) = (711,313, 716,936, 725,489), stdev = 4,310
+  CI (99.9%): [712,074, 721,798] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.1, OpenJDK 64-Bit Server VM, 25.0.1+8-27
+# VM invoker: C:\Users\LAZER\.jdks\openjdk-25.0.1\bin\java.exe
+# VM options: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 300 ms each
+# Measurement: 7 iterations, 300 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v1
+# Parameters: (dataset = NEARLY_SORTED, size = 8192)
+
+# Run progress: 41,67% complete, ETA 00:00:53
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 25970,200 us/op
+# Warmup Iteration   2: 14923,238 us/op
+# Warmup Iteration   3: 16197,516 us/op
+# Warmup Iteration   4: 14887,490 us/op
+# Warmup Iteration   5: 14836,786 us/op
+Iteration   1: 16175,811 us/op
+Iteration   2: 14906,129 us/op
+Iteration   3: 14899,352 us/op
+Iteration   4: 14901,610 us/op
+Iteration   5: 16451,332 us/op
+Iteration   6: 14855,614 us/op
+Iteration   7: 14821,281 us/op
+
+# Run progress: 45,83% complete, ETA 00:00:49
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 26046,942 us/op
+# Warmup Iteration   2: 14900,471 us/op
+# Warmup Iteration   3: 14893,919 us/op
+# Warmup Iteration   4: 14933,786 us/op
+# Warmup Iteration   5: 14884,257 us/op
+Iteration   1: 14930,548 us/op
+Iteration   2: 16198,111 us/op
+Iteration   3: 14946,733 us/op
+Iteration   4: 14866,452 us/op
+Iteration   5: 16200,937 us/op
+Iteration   6: 16224,079 us/op
+Iteration   7: 16205,663 us/op
+
+
+Result "ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v1":
+  15470,261 ±(99.9%) 787,130 us/op [Average]
+  (min, avg, max) = (14821,281, 15470,261, 16451,332), stdev = 697,770
+  CI (99.9%): [14683,131, 16257,390] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.1, OpenJDK 64-Bit Server VM, 25.0.1+8-27
+# VM invoker: C:\Users\LAZER\.jdks\openjdk-25.0.1\bin\java.exe
+# VM options: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 300 ms each
+# Measurement: 7 iterations, 300 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v2
+# Parameters: (dataset = RANDOM, size = 512)
+
+# Run progress: 50,00% complete, ETA 00:00:46
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 53,979 us/op
+# Warmup Iteration   2: 59,824 us/op
+# Warmup Iteration   3: 59,857 us/op
+# Warmup Iteration   4: 60,669 us/op
+# Warmup Iteration   5: 59,489 us/op
+Iteration   1: 59,486 us/op
+Iteration   2: 59,544 us/op
+Iteration   3: 59,838 us/op
+Iteration   4: 59,904 us/op
+Iteration   5: 59,825 us/op
+Iteration   6: 59,874 us/op
+Iteration   7: 59,731 us/op
+
+# Run progress: 54,17% complete, ETA 00:00:42
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 53,991 us/op
+# Warmup Iteration   2: 64,827 us/op
+# Warmup Iteration   3: 65,027 us/op
+# Warmup Iteration   4: 65,223 us/op
+# Warmup Iteration   5: 64,590 us/op
+Iteration   1: 64,239 us/op
+Iteration   2: 64,249 us/op
+Iteration   3: 59,736 us/op
+Iteration   4: 59,689 us/op
+Iteration   5: 59,967 us/op
+Iteration   6: 59,746 us/op
+Iteration   7: 60,213 us/op
+
+
+Result "ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v2":
+  60,431 ±(99.9%) 1,833 us/op [Average]
+  (min, avg, max) = (59,486, 60,431, 64,249), stdev = 1,625
+  CI (99.9%): [58,599, 62,264] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.1, OpenJDK 64-Bit Server VM, 25.0.1+8-27
+# VM invoker: C:\Users\LAZER\.jdks\openjdk-25.0.1\bin\java.exe
+# VM options: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 300 ms each
+# Measurement: 7 iterations, 300 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v2
+# Parameters: (dataset = RANDOM, size = 2048)
+
+# Run progress: 58,33% complete, ETA 00:00:38
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 1190,427 us/op
+# Warmup Iteration   2: 1155,821 us/op
+# Warmup Iteration   3: 1156,558 us/op
+# Warmup Iteration   4: 1159,623 us/op
+# Warmup Iteration   5: 1155,382 us/op
+Iteration   1: 1153,865 us/op
+Iteration   2: 1156,423 us/op
+Iteration   3: 1156,405 us/op
+Iteration   4: 1155,719 us/op
+Iteration   5: 1153,739 us/op
+Iteration   6: 1152,939 us/op
+Iteration   7: 1153,482 us/op
+
+# Run progress: 62,50% complete, ETA 00:00:34
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 1261,115 us/op
+# Warmup Iteration   2: 1211,101 us/op
+# Warmup Iteration   3: 1208,180 us/op
+# Warmup Iteration   4: 1204,267 us/op
+# Warmup Iteration   5: 1205,131 us/op
+Iteration   1: 1204,628 us/op
+Iteration   2: 1207,482 us/op
+Iteration   3: 1208,759 us/op
+Iteration   4: 1205,343 us/op
+Iteration   5: 1160,064 us/op
+Iteration   6: 1207,336 us/op
+Iteration   7: 1204,036 us/op
+
+
+Result "ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v2":
+  1177,159 ±(99.9%) 29,600 us/op [Average]
+  (min, avg, max) = (1152,939, 1177,159, 1208,759), stdev = 26,240
+  CI (99.9%): [1147,558, 1206,759] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.1, OpenJDK 64-Bit Server VM, 25.0.1+8-27
+# VM invoker: C:\Users\LAZER\.jdks\openjdk-25.0.1\bin\java.exe
+# VM options: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 300 ms each
+# Measurement: 7 iterations, 300 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v2
+# Parameters: (dataset = RANDOM, size = 8192)
+
+# Run progress: 66,67% complete, ETA 00:00:30
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 19654,475 us/op
+# Warmup Iteration   2: 15006,338 us/op
+# Warmup Iteration   3: 14998,010 us/op
+# Warmup Iteration   4: 15005,576 us/op
+# Warmup Iteration   5: 14698,671 us/op
+Iteration   1: 14700,876 us/op
+Iteration   2: 14721,114 us/op
+Iteration   3: 15004,362 us/op
+Iteration   4: 14694,029 us/op
+Iteration   5: 15215,840 us/op
+Iteration   6: 14921,514 us/op
+Iteration   7: 15262,505 us/op
+
+# Run progress: 70,83% complete, ETA 00:00:26
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 19730,906 us/op
+# Warmup Iteration   2: 15213,230 us/op
+# Warmup Iteration   3: 14704,005 us/op
+# Warmup Iteration   4: 14646,857 us/op
+# Warmup Iteration   5: 14667,352 us/op
+Iteration   1: 15188,135 us/op
+Iteration   2: 14891,110 us/op
+Iteration   3: 14752,562 us/op
+Iteration   4: 15683,555 us/op
+Iteration   5: 15116,300 us/op
+Iteration   6: 14998,771 us/op
+Iteration   7: 15115,070 us/op
+
+
+Result "ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v2":
+  15018,982 ±(99.9%) 309,724 us/op [Average]
+  (min, avg, max) = (14694,029, 15018,982, 15683,555), stdev = 274,562
+  CI (99.9%): [14709,258, 15328,705] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.1, OpenJDK 64-Bit Server VM, 25.0.1+8-27
+# VM invoker: C:\Users\LAZER\.jdks\openjdk-25.0.1\bin\java.exe
+# VM options: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 300 ms each
+# Measurement: 7 iterations, 300 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v2
+# Parameters: (dataset = NEARLY_SORTED, size = 512)
+
+# Run progress: 75,00% complete, ETA 00:00:22
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 30,731 us/op
+# Warmup Iteration   2: 46,917 us/op
+# Warmup Iteration   3: 46,878 us/op
+# Warmup Iteration   4: 46,105 us/op
+# Warmup Iteration   5: 46,161 us/op
+Iteration   1: 46,222 us/op
+Iteration   2: 46,598 us/op
+Iteration   3: 46,389 us/op
+Iteration   4: 43,734 us/op
+Iteration   5: 16,687 us/op
+Iteration   6: 16,382 us/op
+Iteration   7: 18,341 us/op
+
+# Run progress: 79,17% complete, ETA 00:00:19
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 23,764 us/op
+# Warmup Iteration   2: 29,431 us/op
+# Warmup Iteration   3: 29,148 us/op
+# Warmup Iteration   4: 29,079 us/op
+# Warmup Iteration   5: 29,199 us/op
+Iteration   1: 24,303 us/op
+Iteration   2: 16,455 us/op
+Iteration   3: 16,400 us/op
+Iteration   4: 17,983 us/op
+Iteration   5: 18,904 us/op
+Iteration   6: 18,769 us/op
+Iteration   7: 18,696 us/op
+
+
+Result "ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v2":
+  26,133 ±(99.9%) 14,700 us/op [Average]
+  (min, avg, max) = (16,382, 26,133, 46,598), stdev = 13,031
+  CI (99.9%): [11,433, 40,833] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.1, OpenJDK 64-Bit Server VM, 25.0.1+8-27
+# VM invoker: C:\Users\LAZER\.jdks\openjdk-25.0.1\bin\java.exe
+# VM options: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 300 ms each
+# Measurement: 7 iterations, 300 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v2
+# Parameters: (dataset = NEARLY_SORTED, size = 2048)
+
+# Run progress: 83,33% complete, ETA 00:00:15
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 334,013 us/op
+# Warmup Iteration   2: 328,070 us/op
+# Warmup Iteration   3: 371,968 us/op
+# Warmup Iteration   4: 327,683 us/op
+# Warmup Iteration   5: 327,097 us/op
+Iteration   1: 323,789 us/op
+Iteration   2: 626,080 us/op
+Iteration   3: 626,204 us/op
+Iteration   4: 626,102 us/op
+Iteration   5: 631,774 us/op
+Iteration   6: 624,000 us/op
+Iteration   7: 623,347 us/op
+
+# Run progress: 87,50% complete, ETA 00:00:11
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 334,698 us/op
+# Warmup Iteration   2: 328,260 us/op
+# Warmup Iteration   3: 327,061 us/op
+# Warmup Iteration   4: 326,128 us/op
+# Warmup Iteration   5: 321,087 us/op
+Iteration   1: 354,280 us/op
+Iteration   2: 624,852 us/op
+Iteration   3: 623,578 us/op
+Iteration   4: 624,069 us/op
+Iteration   5: 623,730 us/op
+Iteration   6: 621,943 us/op
+Iteration   7: 623,932 us/op
+
+
+Result "ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v2":
+  584,120 ±(99.9%) 117,353 us/op [Average]
+  (min, avg, max) = (323,789, 584,120, 631,774), stdev = 104,030
+  CI (99.9%): [466,767, 701,473] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.1, OpenJDK 64-Bit Server VM, 25.0.1+8-27
+# VM invoker: C:\Users\LAZER\.jdks\openjdk-25.0.1\bin\java.exe
+# VM options: -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 300 ms each
+# Measurement: 7 iterations, 300 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v2
+# Parameters: (dataset = NEARLY_SORTED, size = 8192)
+
+# Run progress: 91,67% complete, ETA 00:00:07
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 10182,810 us/op
+# Warmup Iteration   2: 7658,290 us/op
+# Warmup Iteration   3: 7668,785 us/op
+# Warmup Iteration   4: 7650,340 us/op
+# Warmup Iteration   5: 7632,133 us/op
+Iteration   1: 7633,110 us/op
+Iteration   2: 7632,423 us/op
+Iteration   3: 7679,325 us/op
+Iteration   4: 7661,960 us/op
+Iteration   5: 7679,070 us/op
+Iteration   6: 7645,488 us/op
+Iteration   7: 7640,815 us/op
+
+# Run progress: 95,83% complete, ETA 00:00:03
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/LAZER/IdeaProjects/lazarev_lab_1/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 10122,230 us/op
+# Warmup Iteration   2: 7687,205 us/op
+# Warmup Iteration   3: 7688,315 us/op
+# Warmup Iteration   4: 7690,175 us/op
+# Warmup Iteration   5: 7696,543 us/op
+Iteration   1: 7690,878 us/op
+Iteration   2: 8959,744 us/op
+Iteration   3: 7690,140 us/op
+Iteration   4: 7706,900 us/op
+Iteration   5: 7726,508 us/op
+Iteration   6: 7686,663 us/op
+Iteration   7: 7707,078 us/op
+
+
+Result "ru.lazer.profiling.BubbleSortJmhBenchmark.bubble_v2":
+  7767,150 ±(99.9%) 388,615 us/op [Average]
+  (min, avg, max) = (7632,423, 7767,150, 8959,744), stdev = 344,497
+  CI (99.9%): [7378,535, 8155,765] (assumes normal distribution)
+
+
+# Run complete. Total time: 00:01:31
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                             (dataset)  (size)  Mode  Cnt      Score     Error  Units
+BubbleSortJmhBenchmark.bubble_v1         RANDOM     512  avgt   14     83,185 ±   2,701  us/op
+BubbleSortJmhBenchmark.bubble_v1         RANDOM    2048  avgt   14   1647,541 ±  13,006  us/op
+BubbleSortJmhBenchmark.bubble_v1         RANDOM    8192  avgt   14  22566,766 ± 277,734  us/op
+BubbleSortJmhBenchmark.bubble_v1  NEARLY_SORTED     512  avgt   14     48,940 ±   3,945  us/op
+BubbleSortJmhBenchmark.bubble_v1  NEARLY_SORTED    2048  avgt   14    716,936 ±   4,862  us/op
+BubbleSortJmhBenchmark.bubble_v1  NEARLY_SORTED    8192  avgt   14  15470,261 ± 787,130  us/op
+BubbleSortJmhBenchmark.bubble_v2         RANDOM     512  avgt   14     60,431 ±   1,833  us/op
+BubbleSortJmhBenchmark.bubble_v2         RANDOM    2048  avgt   14   1177,159 ±  29,600  us/op
+BubbleSortJmhBenchmark.bubble_v2         RANDOM    8192  avgt   14  15018,982 ± 309,724  us/op
+BubbleSortJmhBenchmark.bubble_v2  NEARLY_SORTED     512  avgt   14     26,133 ±  14,700  us/op
+BubbleSortJmhBenchmark.bubble_v2  NEARLY_SORTED    2048  avgt   14    584,120 ± 117,353  us/op
+BubbleSortJmhBenchmark.bubble_v2  NEARLY_SORTED    8192  avgt   14   7767,150 ± 388,615  us/op
+
+Process finished with exit code 0
